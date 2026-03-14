@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  @apply bg-brand-white text-brand-black antialiased;
+  font-family: "Arial Narrow", "Helvetica Neue", "Segoe UI", "Helvetica", "Arial", sans-serif;
+}
+
+h1, h2, h3, h4 {
+  @apply font-black tracking-tight;
+}
+
+.section {
+  @apply py-16 md:py-24 lg:py-32;
+}
+
+.container {
+  @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-20;
+}
+
+.btn {
+  @apply inline-flex h-12 items-center justify-center gap-2 rounded-md px-6 text-xs font-bold uppercase tracking-[0.2em] transition duration-200 ease-in-out;
+}
+
+.btn-primary {
+  @apply bg-brand-black text-brand-white hover:bg-brand-red;
+}
+
+.btn-primary-red {
+  @apply bg-brand-red text-brand-white hover:bg-[#c50500];
+}
+
+.btn-secondary {
+  @apply border border-brand-black text-brand-black hover:border-brand-red hover:text-brand-red;
+}
+
+.btn-secondary-invert {
+  @apply border border-brand-white text-brand-white hover:border-brand-red hover:text-brand-red;
+}
+
+.fade-slide {
+  @apply absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out;
+}
+
+.fade-slide.active {
+  @apply opacity-100;
+}
+
+.checker-strip {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(45deg, #E10600 25%, transparent 25%),
+    linear-gradient(-45deg, #E10600 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #E10600 75%),
+    linear-gradient(-45deg, transparent 75%, #E10600 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}
